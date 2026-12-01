@@ -1,0 +1,4 @@
+# GitHub language stats: Bootstrap is a third-party library, and Blazor .razor
+# components are C# (markup + @code), so count them as C# instead of HTML.
+**/wwwroot/lib/** linguist-vendored
+*.razor linguist-language=C#
