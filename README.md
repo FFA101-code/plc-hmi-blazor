@@ -1,4 +1,4 @@
-# BlazorApp1
+# PLC HMI in Blazor (.NET 10)
 
 A Blazor Server (.NET 10) demo of a PLC operator screen (HMI). The main page simulates a mixer
 station and shows it the way an operator panel would: live gauges, machine controls, interlocks,
